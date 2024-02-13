@@ -1,8 +1,8 @@
-**Note.** This documentation is still in progress, as there are currently no official release for SPC. Things may change in the future.
+**Note.** This documentation is still in progress, as there are currently no official release for Pico. Things may change in the future.
 
 ## Introduction
 
-*Single Player Commands* is a ClassiCube plugin written in C that provides essential building commands for *singleplayer mode*. The most important additions includes:
+**Pico** is a ClassiCube plugin written in C that provides essential building commands for *singleplayer mode*. The most important additions includes:
 
 + Undoing
 + Copy/pasting
