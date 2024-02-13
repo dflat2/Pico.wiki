@@ -21,8 +21,8 @@ The easiest way to get started is to just do `/Help <command>` for each command 
 /Circle <radius> <axis> [mode] @ +
 Draws a circle.
 + radius: positive non-zero integer.
-+ axis&f: X, Y or Z.
-+ mode&f: solid (default) or hollow.
++ axis: X, Y or Z.
++ mode: solid (default) or hollow.
 ```
 
 The *first line* is the command *usage*. The following “convention” was used:
