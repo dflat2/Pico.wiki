@@ -1,5 +1,3 @@
-# Undoing
-
 **TL;DR.** Use `/Undo` to undo, `/Redo` to redo. Don't enable physics.
 
 There are 6 *undo*-related commands:
@@ -129,3 +127,5 @@ graph TD;
     style fill3 color:red
     style cuboid1 color:red
 ```
+
+For convenience, only that 5 most recent terminal operations are displayed to the user.
